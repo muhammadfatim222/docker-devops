@@ -1,0 +1,30 @@
+services:
+
+  wordpress:
+    image: wordpress:latest
+    container_name: my-wordpress
+    restart: always
+    ports:
+      - "8087:80"
+    environment:
+      WORDPRESS_DB_HOST: database:3306
+      WORDPRESS_DB_USER: fatim
+      WORDPRESS_DB_PASSWORD: secret123
+      WORDPRESS_DB_NAME: wordpress_db
+    depends_on:
+      - database
+
+  database:
+    image: mysql:8.0
+    container_name: my-database
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: root123
+      MYSQL_DATABASE: wordpress_db
+      MYSQL_USER: fatim
+      MYSQL_PASSWORD: secret123
+    volumes:
+      - mysql_data:/var/lib/mysql
+
+volumes:
+  mysql_data:
