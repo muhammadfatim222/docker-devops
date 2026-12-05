@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps | Docker Compose Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1120;
+            color: #e5e7eb;
+            line-height: 1.6;
+        }
+
+        header {
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #1e293b;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+
+        .badge {
+            color: #4ade80;
+            background: #123329;
+            padding: 8px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 85px 20px 65px;
+            background: radial-gradient(circle at top, #12345a, #0b1120 65%);
+        }
+
+        .hero h1 {
+            font-size: clamp(35px, 6vw, 58px);
+            margin-bottom: 18px;
+        }
+
+        .hero h1 span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            max-width: 700px;
+            margin: auto;
+            color: #94a3b8;
+            font-size: 17px;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 28px;
+            padding: 12px 25px;
+            background: #0284c7;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .section {
+            padding: 55px 8%;
+        }
+
+        .section h2 {
+            text-align: center;
+            font-size: 30px;
+            margin-bottom: 12px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #94a3b8;
+            margin-bottom: 35px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 22px;
+        }
+
+        .card {
+            background: #111c30;
+            border: 1px solid #26364f;
+            border-radius: 14px;
+            padding: 27px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+            border-color: #38bdf8;
+        }
+
+        .icon {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #94a3b8;
+            font-size: 14px;
+        }
+
+        .status {
+            display: inline-block;
+            margin-top: 20px;
+            color: #4ade80;
+            background: #123329;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+
+        .tech {
+            text-align: center;
+            padding: 35px 15px 65px;
+        }
+
+        .tech span {
+            display: inline-block;
+            margin: 8px;
+            padding: 10px 18px;
+            background: #17243a;
+            border: 1px solid #334155;
+            border-radius: 8px;
+            color: #7dd3fc;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            border-top: 1px solid #1e293b;
+            color: #64748b;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">⚡ DevOps Portfolio</div>
+        <div class="badge">● Docker Project</div>
+    </header>
+
+    <section class="hero">
+        <h1>Building with <span>Docker Compose</span></h1>
+
+        <p>
+            A multi-container DevOps project demonstrating custom Docker images,
+            container orchestration, and service management using Docker Compose.
+        </p>
+
+        <a href="#services" class="button">Explore My Services ↓</a>
+    </section>
+
+    <section class="section" id="services">
+        <h2>My Container Architecture</h2>
+        <p class="subtitle">
+            Three custom images. Three services. One Compose file.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="icon">🌐</div>
+                <h3>Web Server</h3>
+                <p>
+                    A custom Nginx web server serving this responsive
+                    DevOps portfolio dashboard.
+                </p>
+                <div class="status">● Web Service</div>
+            </div>
+
+            <div class="card">
+                <div class="icon">🐍</div>
+                <h3>Python Backend</h3>
+                <p>
+                    A custom Python application packaged inside
+                    its own lightweight Docker image.
+                </p>
+                <div class="status">● Backend Service</div>
+            </div>
+
+            <div class="card">
+                <div class="icon">🐧</div>
+                <h3>Linux Container</h3>
+                <p>
+                    A lightweight Alpine Linux container
+                    running as an independent service.
+                </p>
+                <div class="status">● Linux Service</div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="tech">
+        <h2>Technologies Used</h2>
+        <br>
+        <span>Docker</span>
+        <span>Docker Compose</span>
+        <span>Nginx</span>
+        <span>Python</span>
+        <span>Alpine Linux</span>
+        <span>HTML & CSS</span>
+    </section>
+
+    <footer>
+        Built with passion for DevOps Engineering 🚀
+        <br><br>
+        Learning • Building • Improving
+    </footer>
+
+</body>
+</html>
