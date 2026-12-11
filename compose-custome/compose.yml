@@ -1,0 +1,15 @@
+services:
+  web:
+    container_name: my-custom-web
+    image: fatim-web:v1
+    ports:
+      - 8086:80
+
+
+
+
+  ubuntu:
+    container_name: my-custom-ubuntu
+    image: fatim-ubuntu:v2
+    
+
