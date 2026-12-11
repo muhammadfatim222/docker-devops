@@ -1,0 +1,15 @@
+services:
+
+
+  web:
+    container_name: my_web
+    image: nginx:latest
+    ports:
+      - "8084:80"
+
+
+
+  ubuntu:
+    container_name: my_ubuntu
+    image: ubuntu:latest
+    
